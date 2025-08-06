@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/your-repo-name/static/css/main.bf3b5ea4.css",
+    "main.js": "/your-repo-name/static/js/main.9cc591f6.js",
+    "index.html": "/your-repo-name/index.html",
+    "static/media/search.svg": "/your-repo-name/static/media/search.db964b809d21320fb503cb05f4dc8a09.svg",
+    "main.bf3b5ea4.css.map": "/your-repo-name/static/css/main.bf3b5ea4.css.map",
+    "main.9cc591f6.js.map": "/your-repo-name/static/js/main.9cc591f6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bf3b5ea4.css",
+    "static/js/main.9cc591f6.js"
+  ]
+}
